@@ -11,7 +11,7 @@
 
   <!-- Ajustez ce chemin selon votre installation AutoCAD -->
   <PropertyGroup>
-    <AutoCADPath>C:\Program Files\Autodesk\AutoCAD 2025</AutoCADPath>
+    <AutoCADPath>C:\Program Files\Autodesk\AutoCAD 2026</AutoCADPath>
   </PropertyGroup>
 
   <ItemGroup>
